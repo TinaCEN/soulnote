@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SoulNote · App Demo</title>
+<link rel="icon" href="assets/CodeBuddyAssets/1_2957/1.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="phone-frame">
+<div class="phone-screen" id="screen">
+
+<!-- ========== 页 0：LOGO 启动页 ========== -->
+<div class="page page-logo is-active" id="page-0" data-index="0">
+    <div class="logo-inner">
+        <div class="logo-card">
+            <div class="logo-note">
+                <div class="note-head"></div>
+                <div class="note-body"></div>
+            </div>
+            <div class="logo-wave"></div>
+        </div>
+        <div class="logo-title">SoulNote</div>
+        <div class="logo-subtitle">记录此刻心情</div>
+        <div class="logo-tap">点击进入</div>
+    </div>
+    <!-- 统一蓝色底纹波浪（figma 1_1856/1.svg） -->
+    <img class="page-wave" src="assets/CodeBuddyAssets/1_1856/1.svg" alt="" />
+</div>
+
+<!-- ========== 页 1：引导 01 / figma 1_1862 ========== -->
+<div class="page" id="page-1" data-index="1">
+    <div class="pager"><span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+    <div class="figma-canvas">
+        <div style="width:393px;height:852px;position:absolute;background:white;overflow:hidden">
+            <img class="page-wave" src="assets/CodeBuddyAssets/1_1862/1.svg" alt="" />
+
+            <div class="enter-3" style="left:113px;top:497px;position:absolute;text-align:center">
+                <span style="background:#62B0D7;color:transparent;background-clip:text;font-size:28px;font-weight:500;line-height:1.35">结合个性数据<br/>轻松输入</span>
+            </div>
+            <div class="enter-3" style="left:104px;top:583px;position:absolute"><img src="assets/CodeBuddyAssets/1_1862/2.svg"></div>
+            <div class="enter-3" style="left:292.72px;top:581.87px;position:absolute"><img src="assets/CodeBuddyAssets/1_1862/3.svg"></div>
+
+            <div class="cta-btn enter-4 page-next" data-next="2" style="width:100px;height:43px;left:147px;top:651px;position:absolute">
+                <div style="width:100px;height:43px;position:absolute;background:linear-gradient(249deg,#55ACFA 0%,#C5F3AB 100%);border-radius:16px"></div>
+                <div style="left:28px;top:6px;position:absolute"><span style="background:white;color:transparent;background-clip:text;font-size:22px;font-weight:500">继续</span></div>
+            </div>
+
+            <!-- 卡片容器 01 -->
+            <div class="enter-1" style="width:315.46px;height:311px;left:39px;top:157px;position:absolute">
+                <div style="width:315.46px;height:266.36px;top:44.64px;position:absolute;border-radius:10px;box-shadow:0 4px 20px rgba(157,218,199,0.18);border:1px solid rgba(157,218,199,0.3);background:linear-gradient(180deg,rgba(255,255,255,0.9) 0%,rgba(240,250,244,0.85) 100%)"></div>
+                <div style="left:142px;top:10px;position:absolute;text-align:center"><span style="background:#79BCA7;color:transparent;background-clip:text;font-size:28px;font-weight:500">01</span></div>
+            </div>
+
+            <div class="enter-2" style="left:105px;top:412px;position:absolute"><span style="background:#79BCA7;color:transparent;background-clip:text;font-size:14px;font-weight:500">星座运势</span></div>
+            <div class="enter-2" style="left:231px;top:411px;position:absolute"><span style="background:#79BCA7;color:transparent;background-clip:text;font-size:14px;font-weight:500">天气与时间</span></div>
+            <div class="enter-2" style="left:304.87px;top:410.27px;position:absolute"><img src="assets/CodeBuddyAssets/1_1862/4.svg"></div>
+            <div class="enter-2" style="left:76.42px;top:405.31px;position:absolute"><img src="assets/CodeBuddyAssets/1_1862/5.svg"></div>
+
+            <!-- MBTI 贴纸组 -->
+            <div class="enter-1" style="left:114px;top:231.77px;position:absolute;transform:rotate(-27deg);transform-origin:top left;z-index:2"><span style="background:#79BCA7;color:transparent;background-clip:text;font-size:18px;font-weight:500">MBTI</span></div>
+            <div class="enter-1" style="width:143.21px;height:151.62px;left:127px;top:231.59px;position:absolute">
+                <div style="left:0;top:8.41px;position:absolute"><img src="assets/CodeBuddyAssets/1_1862/6.svg"></div>
+                <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_1862/7.svg"></div>
+                <div style="width:180.57px;height:165.35px;left:-22.92px;top:12.41px;position:absolute">
+                    <div style="width:121.71px;height:114.59px;left:59.25px;top:0;position:absolute;transform:rotate(5deg);transform-origin:top left;background:linear-gradient(129deg,#9DDAC7 0%,#F8F2E4 100%);border-radius:9.48px"></div>
+                    <div style="left:37.93px;top:25.25px;position:absolute"><img src="assets/CodeBuddyAssets/1_1862/8.svg"></div>
+                    <div style="left:33.98px;top:63.18px;position:absolute"><img src="assets/CodeBuddyAssets/1_1862/9.svg"></div>
+                    <div style="width:120.91px;height:115.38px;left:19.07px;top:31.57px;position:absolute;transform:rotate(10deg);transform-origin:top left;background:linear-gradient(180deg,#9FD1FE 0%,white 100%);border-radius:9.48px"></div>
+                    <div style="left:141.67px;top:38px;position:absolute"><img src="assets/CodeBuddyAssets/1_1862/10.svg"></div>
+                    <div style="left:154.67px;top:44px;position:absolute"><img src="assets/CodeBuddyAssets/1_1862/11.svg"></div>
+                </div>
+            </div>
+            <div class="enter-1" style="left:176.31px;top:260.56px;position:absolute"><img src="assets/CodeBuddyAssets/1_1862/12.svg"></div>
+            <div class="enter-1" style="left:201.04px;top:255.13px;position:absolute"><img src="assets/CodeBuddyAssets/1_1862/13.svg"></div>
+            <div class="enter-1" style="left:159.40px;top:300.85px;position:absolute"><img src="assets/CodeBuddyAssets/1_1862/14.svg"></div>
+        </div>
+    </div>
+    <div class="home-indicator"></div>
+</div>
+
+<!-- ========== 页 2：引导 02 / figma 1_1911 ========== -->
+<div class="page" id="page-2" data-index="2">
+    <div class="pager"><span class="dot"></span><span class="dot active"></span><span class="dot"></span><span class="dot"></span></div>
+    <div class="figma-canvas">
+        <div style="width:393px;height:852px;position:absolute;background:white;overflow:hidden">
+            <img class="page-wave" src="assets/CodeBuddyAssets/1_1911/1.svg" alt="" />
+
+            <div class="enter-3" style="left:119px;top:497px;position:absolute;text-align:center">
+                <span style="background:#62B0D7;color:transparent;background-clip:text;font-size:28px;font-weight:500;line-height:1.35">长按屏幕3秒<br/>进行AI浸泡</span>
+            </div>
+            <div class="enter-3" style="left:104px;top:583px;position:absolute"><img src="assets/CodeBuddyAssets/1_1911/2.svg"></div>
+            <div class="enter-3" style="left:292.72px;top:581.87px;position:absolute"><img src="assets/CodeBuddyAssets/1_1911/4.svg"></div>
+
+            <div class="cta-btn enter-4 page-next" data-next="3" style="width:100px;height:43px;left:147px;top:651px;position:absolute;background:linear-gradient(249deg,#55ACFA 0%,#C5F3AB 100%);border-radius:15px"></div>
+            <div class="enter-4" style="left:175px;top:657px;position:absolute;pointer-events:none"><span style="background:white;color:transparent;background-clip:text;font-size:22px;font-weight:500">继续</span></div>
+
+            <!-- 卡片容器 02 -->
+            <div class="enter-1" style="width:315.46px;height:311px;left:39px;top:157px;position:absolute">
+                <div style="width:315.46px;height:266.36px;top:44.64px;position:absolute;border-radius:10px;box-shadow:0 4px 20px rgba(157,218,199,0.18);border:1px solid rgba(157,218,199,0.3);background:linear-gradient(180deg,rgba(255,255,255,0.9) 0%,rgba(240,250,244,0.85) 100%)"></div>
+                <div style="left:142px;top:10px;position:absolute;text-align:center"><span style="background:#62B0D7;color:transparent;background-clip:text;font-size:28px;font-weight:500">02</span></div>
+                <div class="enter-2" style="left:24px;top:80px;position:absolute;z-index:2"><img src="assets/CodeBuddyAssets/1_1911/3.svg"></div>
+                <div class="enter-2" style="left:56px;top:88.45px;position:absolute;transform:rotate(-25deg);transform-origin:top left;z-index:3"><span style="background:#79BCA7;color:transparent;background-clip:text;font-size:14px;font-weight:500">3s</span></div>
+            </div>
+
+            <!-- 手机预览图 + 长按脉冲 -->
+            <img class="enter-1" style="width:229px;height:260px;left:125px;top:205px;position:absolute;box-shadow:0 10px 24px rgba(170,179,187,0.35);border-radius:14px" src="assets/CodeBuddyAssets/1_1911/8.png" />
+            <div class="enter-2 press-ring" style="left:214px;top:286px;position:absolute"><img src="assets/CodeBuddyAssets/1_1911/5.svg"></div>
+            <div class="enter-2 press-ring" style="left:217px;top:288px;position:absolute"><img src="assets/CodeBuddyAssets/1_1911/6.svg"></div>
+            <div class="enter-2 press-ring" style="left:222px;top:291px;position:absolute"><img src="assets/CodeBuddyAssets/1_1911/7.svg"></div>
+        </div>
+    </div>
+    <div class="home-indicator"></div>
+</div>
+
+<!-- ========== 页 3：引导 03 / figma 1_1929 ========== -->
+<div class="page" id="page-3" data-index="3">
+    <div class="pager"><span class="dot"></span><span class="dot"></span><span class="dot active"></span><span class="dot"></span></div>
+    <div class="figma-canvas">
+        <div style="width:393px;height:852px;position:absolute;background:white;overflow:hidden">
+            <img class="page-wave" src="assets/CodeBuddyAssets/1_1929/1.svg" alt="" />
+
+            <div class="enter-3" style="left:113px;top:497px;position:absolute;text-align:center">
+                <span style="background:#62B0D7;color:transparent;background-clip:text;font-size:28px;font-weight:500;line-height:1.35">多种情绪模版<br/>一键分享</span>
+            </div>
+            <div class="enter-3" style="left:104px;top:584px;position:absolute"><img src="assets/CodeBuddyAssets/1_1929/2.svg"></div>
+            <div class="enter-3" style="left:292.72px;top:581.87px;position:absolute"><img src="assets/CodeBuddyAssets/1_1929/3.svg"></div>
+
+            <div class="cta-btn enter-4 page-next" data-next="4" style="width:100px;height:43px;left:147px;top:651px;position:absolute;background:linear-gradient(249deg,#55ACFA 0%,#C5F3AB 100%);border-radius:15px"></div>
+            <div class="enter-4" style="left:175px;top:657px;position:absolute;pointer-events:none"><span style="background:white;color:transparent;background-clip:text;font-size:22px;font-weight:500">继续</span></div>
+
+            <!-- 卡片容器 03 -->
+            <div class="enter-1" style="width:315.46px;height:311px;left:39px;top:157px;position:absolute">
+                <div style="width:315.46px;height:266.36px;top:44.64px;position:absolute;border-radius:10px;box-shadow:0 4px 20px rgba(157,218,199,0.18);border:1px solid rgba(157,218,199,0.3);background:linear-gradient(180deg,rgba(255,255,255,0.9) 0%,rgba(240,250,244,0.85) 100%)"></div>
+                <div style="left:142px;top:10px;position:absolute;text-align:center"><span style="background:#62B0D7;color:transparent;background-clip:text;font-size:28px;font-weight:500">03</span></div>
+            </div>
+
+            <!-- 扇形卡片堆叠 -->
+            <div class="enter-1 fan-cards" style="width:274.78px;height:190.18px;left:62px;top:251.38px;position:absolute">
+                <div style="width:155.51px;height:178.20px;left:119.87px;top:26.85px;position:absolute;transform:rotate(-6deg);transform-origin:top left">
+                    <div style="width:111.20px;height:149.06px;left:50.76px;top:10.13px;position:absolute;transform:rotate(14deg);transform-origin:top left;background:radial-gradient(ellipse 132% 109% at 93% 4%,#F3DFFF 100%);border-radius:15px;box-shadow:0 4px 10px rgba(200,170,230,0.3)"></div>
+                    <img style="width:111.20px;height:149.07px;left:50.78px;top:10.03px;position:absolute;transform:rotate(14deg);transform-origin:top left;mix-blend-mode:overlay;border-radius:15px;opacity:0.8" src="assets/CodeBuddyAssets/1_1929/6.png" />
+                </div>
+                <div style="width:135.40px;height:166.54px;left:102.66px;top:22.01px;position:absolute;transform:rotate(-6deg);transform-origin:top left">
+                    <div style="width:111.20px;height:149.06px;left:25.81px;top:10.95px;position:absolute;transform:rotate(4deg);transform-origin:top left;background:#EDF7FF;border-radius:15px;box-shadow:0 4px 10px rgba(180,210,240,0.35)"></div>
+                    <img style="width:111.20px;height:149.07px;left:25.77px;top:10.51px;position:absolute;transform:rotate(4deg);transform-origin:top left;mix-blend-mode:overlay;border-radius:15px;opacity:0.8" src="assets/CodeBuddyAssets/1_1929/7.png" />
+                </div>
+                <div style="width:111.29px;height:149.24px;left:98.25px;top:24.65px;position:absolute;transform:rotate(-6deg);transform-origin:top left">
+                    <div style="width:111.20px;height:149.06px;top:10.68px;position:absolute;transform:rotate(-6deg);transform-origin:top left;background:radial-gradient(ellipse 113% 111% at 66% 110%,#CDFFDE 0%,#CFF7D3 97%);box-shadow:0 2px 10px rgba(167,195,220,0.25),inset 0 0 6.5px 5px rgba(255,255,255,0.3);border-radius:15px"></div>
+                    <img style="width:111.20px;height:149.07px;left:0.1px;top:10.85px;position:absolute;transform:rotate(-6deg);transform-origin:top left;mix-blend-mode:overlay;border-radius:15px;opacity:0.8" src="assets/CodeBuddyAssets/1_1929/8.png" />
+                </div>
+                <div style="width:135.40px;height:166.11px;left:61.51px;top:20.44px;position:absolute;transform:rotate(-6deg);transform-origin:top left">
+                    <div style="width:111.20px;height:149.06px;left:1.85px;top:32.22px;position:absolute;transform:rotate(-16deg);transform-origin:top left;background:#C6E4FF;box-shadow:0 2px 10px rgba(167,195,220,0.25),inset 0 0 6.5px 5px rgba(255,255,255,0.3);border-radius:15px"></div>
+                    <img style="width:111.20px;height:149.07px;left:1.85px;top:32.22px;position:absolute;transform:rotate(-16deg);transform-origin:top left;mix-blend-mode:overlay;border-radius:15px;opacity:0.8" src="assets/CodeBuddyAssets/1_1929/9.png" />
+                </div>
+                <div style="width:145.99px;height:172.77px;left:30.54px;top:27px;position:absolute;transform:rotate(-6deg);transform-origin:top left">
+                    <div style="width:111.20px;height:149.06px;left:2.76px;top:42.66px;position:absolute;transform:rotate(-21deg);transform-origin:top left;background:radial-gradient(ellipse 149% 144% at 17% 9%,#CDFFDE 0%,#E9F4AD 69%,#9DD1FF 100%);box-shadow:inset 0 0 6.5px 5px rgba(255,255,255,0.3),0 2px 5px #A7C3DC;border-radius:15px"></div>
+                    <img style="width:111.20px;height:149.07px;left:2.76px;top:42.66px;position:absolute;transform:rotate(-21deg);transform-origin:top left;mix-blend-mode:overlay;border-radius:15px;opacity:0.8" src="assets/CodeBuddyAssets/1_1929/10.png" />
+                </div>
+                <div style="width:153.67px;height:177.22px;left:0.96px;top:36.28px;position:absolute;transform:rotate(-6deg);transform-origin:top left">
+                    <div style="width:111.20px;height:149.06px;left:3.48px;top:50.85px;position:absolute;transform:rotate(-24deg);transform-origin:top left;background:#F4FFF7;box-shadow:0 2px 10px rgba(157,209,255,0.3);border-radius:15px"></div>
+                    <img style="width:111.20px;height:149.07px;left:3.51px;top:50.75px;position:absolute;transform:rotate(-24deg);transform-origin:top left;mix-blend-mode:overlay;border-radius:15px;opacity:0.8" src="assets/CodeBuddyAssets/1_1929/11.png" />
+                </div>
+            </div>
+
+            <img class="enter-2" style="width:175px;height:150px;left:39px;top:318px;position:absolute;border-radius:9px;opacity:0.6;mix-blend-mode:multiply" src="assets/CodeBuddyAssets/1_1929/12.png" />
+            <div class="enter-2" style="left:182px;top:309px;position:absolute"><img src="assets/CodeBuddyAssets/1_1929/4.svg"></div>
+            <div class="enter-2" style="left:185px;top:311px;position:absolute"><img src="assets/CodeBuddyAssets/1_1929/5.svg"></div>
+        </div>
+    </div>
+    <div class="home-indicator"></div>
+</div>
+
+<!-- ========== 页 4：引导 04 / figma 1_1962（严格按 figma HTML 坐标） ========== -->
+<div class="page" id="page-4" data-index="4">
+    <div class="pager"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot active"></span></div>
+    <div class="figma-canvas">
+        <div style="width:393px;height:852px;position:absolute;background:white;overflow:hidden">
+
+            <!-- 底部蓝色波浪 SVG：figma left:-138 top:749 -->
+            <img class="page-wave" src="assets/CodeBuddyAssets/1_1962/1.svg" alt="" />
+
+            <!-- 卡片容器：figma width:315.46 height:311 left:39 top:157 -->
+            <div class="enter-1" style="width:315.46px;height:311px;left:39px;top:157px;position:absolute">
+                <!-- 卡片主体（figma 原色是 0.01 透明度，几乎不可见；此处增强使其可见但保持柔和） -->
+                <div style="width:315.46px;height:266.36px;left:0;top:44.64px;position:absolute;border-radius:10px;background:#ffffff;box-shadow:0 8px 24px rgba(157,218,199,0.28);border:1px solid rgba(157,218,199,0.45)"></div>
+                <!-- 卡片顶部色带（figma top:0） -->
+                <div style="width:315.46px;height:58.03px;left:0;top:0;position:absolute;background:rgba(157,218,199,0.0);border-top-left-radius:10px;border-top-right-radius:10px"></div>
+                <!-- "04" figma left:142 top:10 font-size:28 color:#62B0D7 -->
+                <div style="left:142px;top:10px;position:absolute;text-align:center"><span style="background:#62B0D7;color:transparent;background-clip:text;font-size:28px;font-weight:500">04</span></div>
+                <!-- 说明文字 figma left:87 top:81 font-size:14 color:#79BCA7 -->
+                <div class="enter-2" style="left:87px;top:81px;position:absolute;text-align:center"><span style="background:#79BCA7;color:transparent;background-clip:text;font-size:14px;font-weight:500">颜色深浅代表记录频率</span></div>
+                <!-- 热力图（来自 figma 1_2977/1.png，258×159，居中放入卡片下半部分） -->
+                <img class="enter-3 heatmap-img" src="assets/CodeBuddyAssets/1_2977/1.png" style="width:258px;height:159px;left:28.73px;top:120px;position:absolute;filter:drop-shadow(0 6px 14px rgba(130,180,220,0.22))" />
+            </div>
+
+            <!-- "回头看看记录" 主文案 figma left:113 top:527 font-size:28 color:#62B0D7 -->
+            <div class="enter-3" style="left:113px;top:527px;position:absolute;text-align:center">
+                <span style="background:#62B0D7;color:transparent;background-clip:text;font-size:28px;font-weight:500">回头看看记录</span>
+            </div>
+
+            <!-- 箭头路径 SVG (figma 2.svg) left:104 top:583 -->
+            <div class="enter-3" style="left:104px;top:583px;position:absolute"><img src="assets/CodeBuddyAssets/1_1962/2.svg"></div>
+
+            <!-- 箭头头部 SVG (figma 3.svg) left:294 top:583（严格按 figma 坐标） -->
+            <div class="enter-3" style="left:294px;top:583px;position:absolute"><img src="assets/CodeBuddyAssets/1_1962/3.svg"></div>
+
+            <!-- "开始" 按钮 figma width:100 height:43 left:147 top:651（点击进入 MBTI 选择页 page-5） -->
+            <div class="cta-btn enter-4 page-next" data-next="5" style="width:100px;height:43px;left:147px;top:651px;position:absolute">
+                <div style="width:100px;height:43px;left:0;top:0;position:absolute;background:linear-gradient(249deg,#55ACFA 0%,#C5F3AB 100%);border-radius:15px"></div>
+                <!-- "开始" 文字 figma left:28 top:6 font-size:22 -->
+                <div style="left:28px;top:6px;position:absolute;text-align:center"><span style="background:white;color:transparent;background-clip:text;font-size:22px;font-weight:500">开始</span></div>
+            </div>
+
+        </div>
+    </div>
+    <div class="home-indicator"></div>
+</div>
+
+<!-- ========== 页 5：我的 MBTI / figma 1_2014（按【开始】进入） ========== -->
+<div class="page page-mbti" id="page-5" data-index="5">
+    <div class="figma-canvas">
+        <div style="width:393px;height:852px;position:absolute;overflow:hidden">
+
+            <!-- 顶部返回箭头 SVG (figma 1.svg) left:-85 top:21 -->
+            <div class="mbti-back page-next" data-next="0" style="left:-85px;top:21px;position:absolute;cursor:pointer;padding:10px 10px 10px 95px">
+                <img src="assets/CodeBuddyAssets/1_2014/1.svg" />
+            </div>
+
+            <!-- 顶部标题栏：我的 MBTI (figma width:359 height:52 left:17 top:15) -->
+            <div class="enter-1" style="width:359px;height:52px;left:17px;top:15px;position:absolute">
+                <div style="width:247px;height:28px;left:56px;top:12px;position:absolute;text-align:center">
+                    <span style="color:#1D1B20;font-size:22px;font-weight:500">我的MBTI</span>
+                </div>
+            </div>
+
+            <!-- 卡片 1：我是小黄 (figma left:45 top:214) -->
+            <div class="mbti-card enter-2" style="width:148px;height:155px;left:45px;top:214px;position:absolute">
+                <div class="mbti-select-bg"></div>
+                <img class="mbti-avatar" style="width:148px;height:121px;left:0;top:0;position:absolute" src="assets/CodeBuddyAssets/1_2014/8.png" />
+                <div style="left:38px;top:133px;position:absolute;text-align:center">
+                    <span style="background:#EDAF08;color:transparent;background-clip:text;font-size:18px;font-weight:500">我是小黄</span>
+                </div>
+            </div>
+
+            <!-- 卡片 2：我是小紫 (figma left:208 top:220) -->
+            <div class="mbti-card enter-2" style="width:149px;height:149px;left:208px;top:220px;position:absolute">
+                <div class="mbti-select-bg"></div>
+                <img class="mbti-avatar" style="width:149px;height:116px;left:0;top:0;position:absolute" src="assets/CodeBuddyAssets/1_2014/10.png" />
+                <div style="left:44px;top:127px;position:absolute;text-align:center">
+                    <span style="background:#BC93C9;color:transparent;background-clip:text;font-size:18px;font-weight:500">我是小紫</span>
+                </div>
+            </div>
+
+            <!-- 卡片 3：我是小绿 (figma left:44 top:440) -->
+            <div class="mbti-card enter-3" style="width:149px;height:149px;left:44px;top:440px;position:absolute">
+                <div class="mbti-select-bg"></div>
+                <img class="mbti-avatar" style="width:149px;height:116px;left:0;top:0;position:absolute" src="assets/CodeBuddyAssets/1_2014/7.png" />
+                <div style="left:33px;top:127px;position:absolute;text-align:center">
+                    <span style="background:#398C50;color:transparent;background-clip:text;font-size:18px;font-weight:500">我是小绿</span>
+                </div>
+            </div>
+
+            <!-- 卡片 4：我是小蓝 (figma left:208 top:434) -->
+            <div class="mbti-card enter-3" style="width:149px;height:155px;left:208px;top:434px;position:absolute">
+                <div class="mbti-select-bg"></div>
+                <img class="mbti-avatar" style="width:149px;height:115px;left:0;top:0;position:absolute" src="assets/CodeBuddyAssets/1_2014/3.png" />
+                <div style="left:38px;top:133px;position:absolute;text-align:center">
+                    <span style="background:#00A5C2;color:transparent;background-clip:text;font-size:18px;font-weight:500">我是小蓝</span>
+                </div>
+            </div>
+
+            <!-- 跳过 按钮 (figma left:179 top:660) —— 点击回 Logo 循环演示 -->
+            <div class="enter-4 page-next skip-btn" data-next="0" style="left:179px;top:660px;position:absolute;text-align:center;cursor:pointer;padding:6px 12px">
+                <span style="background:#55ACFA;color:transparent;background-clip:text;font-size:18px;font-weight:500">跳过</span>
+            </div>
+
+        </div>
+    </div>
+    <div class="home-indicator"></div>
+</div>
+
+<!-- ========== 页 6：MBTI 紫色系子类型 / figma 1_2078 ========== -->
+<div class="page page-mbti page-mbti-detail" id="page-6" data-index="6">
+    <div class="figma-canvas">
+        <div style="width:393px;height:852px;position:absolute;overflow:hidden">
+
+            <!-- 返回箭头 (figma 1.svg) left:-85 top:21 —— 点击回到 MBTI 选择 -->
+            <div class="mbti-back page-next" data-next="5" style="left:-85px;top:21px;position:absolute;cursor:pointer;padding:10px 10px 10px 95px">
+                <img src="assets/CodeBuddyAssets/1_2078/1.svg" />
+            </div>
+
+            <!-- 顶部标题栏 -->
+            <div class="enter-1" style="width:359px;height:52px;left:17px;top:15px;position:absolute">
+                <div style="width:247px;height:28px;left:56px;top:12px;position:absolute;text-align:center">
+                    <span style="color:#1D1B20;font-size:22px;font-weight:500">我的MBTI</span>
+                </div>
+            </div>
+
+            <!-- 紫色系 MBTI 四宫格 —— 每张卡套一层 wrap，内含 figma 原始的"淡蓝选中底板" -->
+            <!-- ENTP (figma left:50 top:221) -->
+            <div class="mbti-sub-wrap enter-2" data-type="ENTP" style="width:137px;height:136px;left:50px;top:221px;position:absolute">
+                <div class="mbti-sub-bg"></div>
+                <img class="mbti-sub-card" style="width:137px;height:136px;position:absolute;left:0;top:0" src="assets/CodeBuddyAssets/1_2078/9.png" />
+            </div>
+            <!-- ENTJ (figma left:207 top:221) —— 默认选中（对应 figma 1_2093） -->
+            <div class="mbti-sub-wrap enter-2 is-picked" data-type="ENTJ" style="width:137px;height:136px;left:207px;top:221px;position:absolute">
+                <div class="mbti-sub-bg"></div>
+                <img class="mbti-sub-card" style="width:137px;height:136px;position:absolute;left:0;top:0" src="assets/CodeBuddyAssets/1_2078/8.png" />
+            </div>
+            <!-- INTJ (figma left:50 top:426) -->
+            <div class="mbti-sub-wrap enter-3" data-type="INTJ" style="width:137px;height:137px;left:50px;top:426px;position:absolute">
+                <div class="mbti-sub-bg"></div>
+                <img class="mbti-sub-card" style="width:137px;height:137px;position:absolute;left:0;top:0" src="assets/CodeBuddyAssets/1_2078/10.png" />
+            </div>
+            <!-- INTP (figma left:207 top:426) -->
+            <div class="mbti-sub-wrap enter-3" data-type="INTP" style="width:137px;height:137px;left:207px;top:426px;position:absolute">
+                <div class="mbti-sub-bg"></div>
+                <img class="mbti-sub-card" style="width:137px;height:137px;position:absolute;left:0;top:0" src="assets/CodeBuddyAssets/1_2078/11.png" />
+            </div>
+
+            <!-- 当前选中 MBTI 文本（动态更新） -->
+            <div class="enter-4 mbti-picked-label" style="left:0;right:0;top:600px;position:absolute;text-align:center;font-size:18px;color:#7c6bb0;letter-spacing:3px;font-weight:500">ENTJ</div>
+
+            <!-- 完成按钮 → 跳转最终确认页 page-7 -->
+            <div class="cta-btn enter-4 mbti-done-btn" style="width:160px;height:46px;left:116.5px;top:660px;position:absolute;cursor:pointer">
+                <div style="width:100%;height:100%;position:absolute;background:linear-gradient(249deg,#55ACFA 0%,#C5F3AB 100%);border-radius:15px;box-shadow:0 8px 18px rgba(85,172,250,0.28)"></div>
+                <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
+                    <span style="background:white;color:transparent;background-clip:text;font-size:20px;font-weight:500;letter-spacing:4px">完成</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="home-indicator"></div>
+</div>
+
+<!-- ========== 页 7：MBTI 最终确认（figma 1_2298） ========== -->
+<div class="page page-mbti-final" id="page-7" data-index="7">
+    <div class="figma-canvas">
+        <!-- 整页紫色渐变背景 + 顶部/底部白色波浪 -->
+        <div class="mbti-final-bg">
+            <!-- 顶部装饰波浪 -->
+            <svg class="wave-top" viewBox="0 0 393 80" preserveAspectRatio="none">
+                <path d="M0,0 L393,0 L393,50 C320,70 260,30 180,45 C110,58 60,25 0,40 Z" fill="#ffffff" fill-opacity="0.9"/>
+                <path d="M0,0 L393,0 L393,30 C310,50 240,10 160,28 C90,42 40,15 0,25 Z" fill="#ffffff"/>
+            </svg>
+            <!-- 底部浮动波浪（你要求上下轻微浮动的那个） -->
+            <svg class="wave-bottom" viewBox="0 0 393 140" preserveAspectRatio="none">
+                <path class="wave-bottom-back" d="M0,90 C80,60 160,110 250,80 C320,55 360,90 393,75 L393,140 L0,140 Z" fill="#ffffff" fill-opacity="0.55"/>
+                <path class="wave-bottom-front" d="M0,110 C90,80 180,130 270,100 C330,80 370,105 393,95 L393,140 L0,140 Z" fill="#ffffff"/>
+            </svg>
+        </div>
+
+        <div style="width:393px;height:852px;position:absolute;overflow:hidden">
+
+            <!-- 返回箭头（figma 1.svg left:-84 top:21） -->
+            <div class="mbti-back page-next" data-next="6" style="left:-84px;top:21px;position:absolute;cursor:pointer;padding:10px 10px 10px 95px">
+                <img src="assets/CodeBuddyAssets/1_2298/1.svg" />
+            </div>
+
+            <!-- 顶部标题栏：我的 MBTI （figma left:17 top:15） -->
+            <div class="enter-1" style="width:359px;height:52px;left:17px;top:15px;position:absolute">
+                <div style="width:247px;height:28px;left:56px;top:12px;position:absolute;text-align:center">
+                    <span style="color:#1D1B20;font-size:22px;font-weight:500">我的&nbsp;MBTI</span>
+                </div>
+            </div>
+
+            <!-- 主角色大图：figma width:316 height:316 left:39 top:189 -->
+            <img class="final-hero enter-2" id="final-hero-img" style="width:316px;height:316px;left:39px;top:189px;position:absolute" src="assets/CodeBuddyAssets/1_2298/2.png" />
+
+            <!-- 寄语文案 figma left:89 top:511 font-size:16 color:#414141 -->
+            <div class="final-quote enter-3" id="final-quote" style="left:17px;right:17px;top:511px;position:absolute;text-align:center;color:#414141;font-size:16px;font-weight:500;line-height:1.9">
+                把"效率至上"模式调成静音，<br/>
+                试试用"关你屁事"的心态，<br/>
+                去看看宇宙的边边角角，<br/>
+                放心吧，<br/>
+                你的帝国一时半会倒闭不了。
+            </div>
+
+            <!-- 确认按钮 figma width:100 height:43 left:147 top:767 → 进入星座页 page-8 -->
+            <div class="cta-btn enter-4 final-confirm-btn page-next" data-next="8" style="width:100px;height:43px;left:147px;top:767px;position:absolute;cursor:pointer">
+                <div style="width:100px;height:43px;left:0;top:0;position:absolute;background:white;border-radius:41px;box-shadow:0 6px 16px rgba(140,110,200,0.3)"></div>
+                <div style="left:28px;top:6px;position:absolute;text-align:center">
+                    <span style="color:#414141;font-size:22px;font-weight:500">确认</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="home-indicator"></div>
+</div>
+
+<!-- ========== 页 8：我的星座 / figma 1_2109 （日期选择器） ========== -->
+<div class="page page-zodiac" id="page-8" data-index="8">
+    <div class="figma-canvas">
+        <div class="zodiac-bg"></div>
+        <div style="width:393px;height:852px;position:absolute;overflow:hidden">
+
+            <!-- 返回箭头 (figma 1.svg) left:-84 top:21 -->
+            <div class="mbti-back page-next" data-next="7" style="left:-84px;top:21px;position:absolute;cursor:pointer;padding:10px 10px 10px 95px">
+                <img src="assets/CodeBuddyAssets/1_2109/1.svg" />
+            </div>
+
+            <!-- 顶部标题栏：我的星座 (figma left:17 top:15) -->
+            <div class="enter-1" style="width:359px;height:52px;left:17px;top:15px;position:absolute">
+                <div style="width:247px;height:28px;left:56px;top:12px;position:absolute;text-align:center">
+                    <span style="color:#1D1B20;font-size:22px;font-weight:500">我的星座</span>
+                </div>
+            </div>
+
+            <!-- 日期选择器 wheel picker （figma 297×213 left:49 top:279） -->
+            <div class="enter-2 date-picker" style="width:297px;height:213px;left:49px;top:279px;position:absolute">
+                <!-- 三列滚轮 -->
+                <div class="wheel-col" data-col="month"></div>
+                <div class="wheel-col" data-col="day"></div>
+                <div class="wheel-col" data-col="year"></div>
+                <!-- 高亮中间选中行 -->
+                <div class="wheel-selected-bar"></div>
+                <!-- 上下蒙层让两端"淡出"，强化滚轮立体感 -->
+                <div class="wheel-mask wheel-mask-top"></div>
+                <div class="wheel-mask wheel-mask-bottom"></div>
+            </div>
+
+            <!-- 当前星座文字 (figma left:158 top:534 font-size:26 white + 蓝色光晕) -->
+            <div class="enter-3 zodiac-label" id="zodiac-label" style="left:0;right:0;top:534px;position:absolute;text-align:center;font-size:26px;font-weight:600;color:#ffffff;text-shadow:0 4px 10px rgba(85,172,250,0.55),0 0 2px rgba(85,172,250,0.8);letter-spacing:4px">处女座</div>
+
+            <!-- 下划线 SVG (figma 3.svg left:122 top:569.5) -->
+            <div class="enter-3" style="left:122px;top:569.5px;position:absolute"><img src="assets/CodeBuddyAssets/1_2109/3.svg" /></div>
+
+            <!-- 确认按钮 (figma left:147 top:767) → 进入首页 page-9 -->
+            <div class="cta-btn enter-4 zodiac-confirm-btn page-next" data-next="9" style="width:100px;height:43px;left:147px;top:767px;position:absolute;cursor:pointer">
+                <div style="width:100px;height:43px;left:0;top:0;position:absolute;background:white;border-radius:41px;box-shadow:0 6px 16px rgba(85,172,250,0.3)"></div>
+                <div style="left:28px;top:6px;position:absolute;text-align:center">
+                    <span style="background:#55ACFA;color:transparent;background-clip:text;font-size:22px;font-weight:500">确认</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="home-indicator"></div>
+</div>
+
+<!-- ========== 页 9：首页 · 纸条（figma 1_2320 · 早晨 6:00-11:00） ========== -->
+<div class="page page-home page-home-morning" id="page-9" data-index="9" data-period="morning">
+    <div class="figma-canvas">
+        <div class="home-bg"></div>
+        <div style="width:393px;height:852px;position:absolute;overflow:hidden">
+
+            <!-- 顶部返回箭头 (figma 1.svg left:-101 top:3) -->
+            <div class="mbti-back page-next" data-next="0" style="left:-101px;top:3px;position:absolute;cursor:pointer;padding:10px 10px 10px 110px">
+                <img src="assets/CodeBuddyAssets/1_2320/1.svg" />
+            </div>
+
+            <!-- 顶部标题"纸条" figma left:20 top:10 -->
+            <div class="enter-1" style="width:359px;height:52px;left:20px;top:10px;position:absolute">
+                <div style="width:247px;height:28px;left:56px;top:12px;position:absolute;text-align:center">
+                    <span style="color:#1D1B20;font-size:22px;font-weight:500">纸条</span>
+                </div>
+            </div>
+
+            <!-- 主标题 "你现在在想什么呢？ 昨晚的梦，还记得吗？" -->
+            <div class="enter-1 home-title" style="left:18px;top:71px;position:absolute;font-size:38px;font-weight:500;line-height:1.2">
+                <span style="background:#55ACFA;color:transparent;background-clip:text">你现在<br/>在想什么呢？<br/></span>
+                <span style="background:#A1A1A1;color:transparent;background-clip:text">昨晚的梦，<br/>还记得吗？</span>
+            </div>
+
+            <!-- 瀑布流卡片 1：灰色 2025/01/21 (figma left:19 top:325 178x190) -->
+            <div class="enter-2 note-card" style="width:178px;height:190px;left:19px;top:325px;position:absolute;background:rgba(210,210,210,0.75);border-radius:15px">
+                <div style="width:128px;left:25px;top:20px;position:absolute;text-align:right"><span style="color:rgba(0,0,0,0.35);font-size:8px;font-weight:500">2025/01/21</span></div>
+                <div style="width:128px;left:25px;top:41px;position:absolute;line-height:1.7"><span style="color:rgba(0,0,0,0.35);font-size:12px;font-weight:500">有时候感觉很多事情<br/>是在梦里出现过<br/>但是在现实生活中<br/>突然之间又出现了<br/>奇怪的人和奇怪的事<br/>很怀疑是不是异空间<br/>.......</span></div>
+            </div>
+
+            <!-- 瀑布流卡片 2：四角渐变 2025/01/01 (figma left:213 top:393 152x166) -->
+            <div class="enter-2 note-card" style="width:152px;height:166px;left:213px;top:393px;position:absolute;border-radius:15px;background:
+                linear-gradient(to bottom right, #FFF7C7 0%, #CBDFDC 25%, #96C7F2 50%) bottom right / 50% 50% no-repeat,
+                linear-gradient(to bottom left,  #FFF7C7 0%, #CBDFDC 25%, #96C7F2 50%) bottom left  / 50% 50% no-repeat,
+                linear-gradient(to top left,     #FFF7C7 0%, #CBDFDC 25%, #96C7F2 50%) top left     / 50% 50% no-repeat,
+                linear-gradient(to top right,    #FFF7C7 0%, #CBDFDC 25%, #96C7F2 50%) top right    / 50% 50% no-repeat">
+                <div style="width:130px;left:11px;top:12px;position:absolute;text-align:right"><span style="color:rgba(0,0,0,0.35);font-size:8px;font-weight:500">2025/01/01</span></div>
+                <div style="width:130px;left:11px;top:33px;position:absolute;line-height:1.7"><span style="color:rgba(0,0,0,0.35);font-size:12px;font-weight:500">这里的逻辑开始变得可疑<br/>像是一场没排练好的话剧<br/>那些突然闯入的人<br/>带着梦里才有的荒诞感<br/>却在光天化日之下<br/>演得一本正经......</span></div>
+            </div>
+
+            <!-- 瀑布流卡片 3：蓝紫黄渐变 2025/01/13 (figma left:19 top:527 181x294) —— 主卡，最大 -->
+            <div class="enter-3 note-card" style="width:181px;height:294px;left:19px;top:527px;position:absolute;border-radius:15px;background:radial-gradient(ellipse 115% 87% at 8% 4%, #55ACFA 0%, #E6BDFF 50%, #FFF7C7 100%)">
+                <div style="width:131px;left:25px;top:24px;position:absolute;text-align:right"><span style="color:rgba(0,0,0,0.5);font-size:8px;font-weight:500">2025/01/13</span></div>
+                <div style="width:131px;left:25px;top:45px;position:absolute;line-height:1.7"><span style="color:rgba(0,0,0,0.5);font-size:12px;font-weight:500">现实有时候像是一场延迟播放的电影，<br/>我在昨晚的梦里，<br/>已经提前看过了它的底片。<br/>那些路人交谈的语气，<br/>甚至空气里潮湿的比例，<br/>都准得让人心惊。</span></div>
+            </div>
+
+            <!-- 瀑布流卡片 4：绿色 2025/01/04 (figma left:213 top:571 162x250) -->
+            <div class="enter-3 note-card" style="width:162px;height:250px;left:213px;top:571px;position:absolute;background:#C5F3AB;border-radius:15px">
+                <div style="width:140px;left:11px;top:30px;position:absolute;text-align:right"><span style="color:rgba(0,0,0,0.5);font-size:8px;font-weight:500">2025/01/04</span></div>
+                <div style="left:11px;top:51px;position:absolute;line-height:1.7"><span style="color:rgba(0,0,0,0.5);font-size:12px;font-weight:500">我怀疑，<br/>我们其实生活在<br/>别人的梦境边缘。</span></div>
+            </div>
+
+            <!-- 新纸条悬浮按钮（figma 组件 10_775）(301, 701) 53x53 —— 内部铅笔 31x31 at (11,11.11) -->
+            <div class="enter-4 fab-btn" title="写一条新纸条" style="width:53.21px;height:53.21px;left:301px;top:701px;position:absolute;cursor:pointer">
+                <img class="fab-circle" src="assets/CodeBuddyAssets/10_775/1.svg" style="position:absolute;left:0;top:0;width:53.21px;height:53.21px" />
+                <img class="fab-pencil" src="assets/CodeBuddyAssets/10_775/2.svg" style="position:absolute;left:11px;top:11.11px;width:31px;height:31px" />
+            </div>
+
+            <!-- 底部 TabBar figma width:393 height:73 left:0 top:779 -->
+            <div class="enter-4 home-tabbar" style="width:393px;height:73px;left:0;top:779px;position:absolute">
+                <div class="tabbar-bg"></div>
+                <!-- 主页（当前选中） -->
+                <div class="tab-item is-active" data-tab="home" style="left:41px;top:14px;position:absolute;width:32px;height:50px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2320/2.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:39px;text-align:center"><span style="background:#62B0D7;color:transparent;background-clip:text;font-size:10px;font-weight:400">主页</span></div>
+                </div>
+                <!-- 记录 -->
+                <div class="tab-item" data-tab="record" style="left:189px;top:14px;position:absolute;width:32.88px;height:50px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2320/4.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:39px;text-align:center"><span style="color:#A1A1A1;font-size:10px;font-weight:400">记录</span></div>
+                </div>
+                <!-- 用户 -->
+                <div class="tab-item page-next" data-tab="user" data-next="16" style="left:325px;top:14px;position:absolute;width:32px;height:50px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2320/3.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:39px;text-align:center"><span style="color:#A1A1A1;font-size:10px;font-weight:400">用户</span></div>
+                </div>
+            </div>
+
+            <!-- 时段切换器（右上角，迷你浮动按钮组） -->
+            <div class="period-switch" style="position:absolute;right:14px;top:58px;z-index:20">
+                <button class="period-btn is-active" data-goto="9"  title="早晨 6:00-11:00">☀</button>
+                <button class="period-btn" data-goto="10" title="午后 12:00-18:00">🌤</button>
+                <button class="period-btn" data-goto="11" title="傍晚 19:00-23:00">🌆</button>
+                <button class="period-btn" data-goto="12" title="深夜 23:00-05:00">🌙</button>
+            </div>
+
+        </div>
+    </div>
+    <div class="home-indicator"></div>
+</div>
+
+<!-- ========== 页 10：首页 · 纸条（figma 1_2365 · 午后 12:00-18:00） ========== -->
+<div class="page page-home page-home-noon" id="page-10" data-index="10" data-period="noon">
+    <div class="figma-canvas">
+        <div class="home-bg"></div>
+        <div style="width:393px;height:852px;position:absolute;overflow:hidden">
+
+            <!-- 返回箭头 (figma 1.svg left:-101 top:3) -->
+            <div class="mbti-back page-next" data-next="0" style="left:-101px;top:3px;position:absolute;cursor:pointer;padding:10px 10px 10px 110px">
+                <img src="assets/CodeBuddyAssets/1_2365/1.svg" />
+            </div>
+
+            <!-- 顶部标题 "纸条" figma left:20 top:10 -->
+            <div class="enter-1" style="width:359px;height:52px;left:20px;top:10px;position:absolute">
+                <div style="width:247px;height:28px;left:56px;top:12px;position:absolute;text-align:center">
+                    <span style="color:#1D1B20;font-size:22px;font-weight:500">纸条</span>
+                </div>
+            </div>
+
+            <!-- 主问候 "你现在在想什么呢？ 在这里，把心事拧干。" figma left:18 top:71 -->
+            <div class="enter-1 home-title" style="left:18px;top:71px;position:absolute;font-size:38px;font-weight:500;line-height:1.2">
+                <span style="background:#55ACFA;color:transparent;background-clip:text">你现在<br/>在想什么呢？<br/></span>
+                <span style="background:#A1A1A1;color:transparent;background-clip:text">在这里，<br/>把心事拧干。</span>
+            </div>
+
+            <!-- 瀑布流卡 1：薄荷奶黄 2025/01/21 figma (15, 325) 178x190 -->
+            <div class="enter-2 note-card" style="width:178px;height:190px;left:15px;top:325px;position:absolute;background:linear-gradient(159deg,#B3F1DE 0%,#FFF7C7 100%);border-radius:15px">
+                <div style="width:128px;left:25px;top:20px;position:absolute;text-align:right"><span style="color:rgba(0,0,0,0.35);font-size:8px;font-weight:500">2025/01/21</span></div>
+                <div style="width:128px;left:25px;top:41px;position:absolute;line-height:1.7"><span style="color:rgba(0,0,0,0.35);font-size:12px;font-weight:500">有时候感觉很多事情<br/>是在梦里出现过<br/>但是在现实生活中<br/>突然之间又出现了<br/>奇怪的人和奇怪的事<br/>很怀疑是不是异空间<br/>.......</span></div>
+            </div>
+
+            <!-- 瀑布流卡 2：蓝紫黄线性渐变 2025/01/13 figma (15, 527) 181x294 —— 主卡 -->
+            <div class="enter-3 note-card" style="width:181px;height:294px;left:15px;top:527px;position:absolute;border-radius:15px;background:linear-gradient(147deg,#55ACFA 0%,#E6BDFF 50%,#FFF7C7 100%)">
+                <div style="width:131px;left:25px;top:24px;position:absolute;text-align:right"><span style="color:rgba(0,0,0,0.5);font-size:8px;font-weight:500">2025/01/13</span></div>
+                <div style="width:131px;left:25px;top:45px;position:absolute;line-height:1.7"><span style="color:rgba(0,0,0,0.5);font-size:12px;font-weight:500">现实有时候像是一场延迟播放的电影，<br/>我在昨晚的梦里，<br/>已经提前看过了它的底片。<br/>那些路人交谈的语气，<br/>甚至空气里潮湿的比例，<br/>都准得让人心惊。</span></div>
+            </div>
+
+            <!-- 瀑布流卡 3：米白 2025/01/04 figma (209, 571) 162x250 -->
+            <div class="enter-3 note-card" style="width:162px;height:250px;left:209px;top:571px;position:absolute;background:#F8F2E4;border-radius:15px">
+                <div style="width:140px;left:11px;top:30px;position:absolute;text-align:right"><span style="color:rgba(0,0,0,0.5);font-size:8px;font-weight:500">2025/01/04</span></div>
+                <div style="left:11px;top:51px;position:absolute;line-height:1.7"><span style="color:rgba(0,0,0,0.5);font-size:12px;font-weight:500">我怀疑，<br/>我们其实生活在<br/>别人的梦境边缘。</span></div>
+            </div>
+
+            <!-- 新纸条悬浮按钮 figma (301, 701) 53x53 -->
+            <div class="enter-4 fab-btn" title="写一条新纸条" style="width:53.21px;height:53.21px;left:301px;top:701px;position:absolute;cursor:pointer">
+                <img class="fab-circle" src="assets/CodeBuddyAssets/10_775/1.svg" style="position:absolute;left:0;top:0;width:53.21px;height:53.21px" />
+                <img class="fab-pencil" src="assets/CodeBuddyAssets/10_775/2.svg" style="position:absolute;left:11px;top:11.11px;width:31px;height:31px" />
+            </div>
+
+            <!-- 底部 TabBar figma width:393 height:73 left:0 top:779 -->
+            <div class="enter-4 home-tabbar home-tabbar-noon" style="width:393px;height:73px;left:0;top:779px;position:absolute">
+                <div class="tabbar-bg"></div>
+                <div class="tab-item is-active" data-tab="home" style="left:41px;top:14px;position:absolute;width:32px;height:50px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2365/4.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:39px;text-align:center"><span style="background:#62B0D7;color:transparent;background-clip:text;font-size:10px;font-weight:400">主页</span></div>
+                </div>
+                <!-- 中间 tab：历史 -->
+                <div class="tab-item page-next" data-tab="history" data-next="15" style="left:183px;top:13px;position:absolute;width:34px;height:51px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2365/5.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:40px;text-align:center"><span style="color:#A1A1A1;font-size:10px;font-weight:400">历史</span></div>
+                </div>
+                <div class="tab-item page-next" data-tab="user" data-next="16" style="left:325px;top:14px;position:absolute;width:32px;height:50px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2365/6.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:39px;text-align:center"><span style="color:#A1A1A1;font-size:10px;font-weight:400">用户</span></div>
+                </div>
+            </div>
+
+            <!-- 时段切换器 -->
+            <div class="period-switch" style="position:absolute;right:14px;top:58px;z-index:20">
+                <button class="period-btn" data-goto="9"  title="早晨 6:00-11:00">☀</button>
+                <button class="period-btn is-active" data-goto="10" title="午后 12:00-18:00">🌤</button>
+                <button class="period-btn" data-goto="11" title="傍晚 19:00-23:00">🌆</button>
+                <button class="period-btn" data-goto="12" title="深夜 23:00-05:00">🌙</button>
+            </div>
+
+        </div>
+    </div>
+    <div class="home-indicator"></div>
+</div>
+
+<!-- ========== 页 11：首页 · 纸条（figma 1_2415 · 傍晚 19:00-23:00） ========== -->
+<div class="page page-home page-home-evening" id="page-11" data-index="11" data-period="evening">
+    <div class="figma-canvas">
+        <div class="home-bg"></div>
+        <div style="width:393px;height:852px;position:absolute;overflow:hidden">
+
+            <!-- 返回箭头 (figma 1.svg left:-101 top:3) -->
+            <div class="mbti-back page-next" data-next="0" style="left:-101px;top:3px;position:absolute;cursor:pointer;padding:10px 10px 10px 110px">
+                <img src="assets/CodeBuddyAssets/1_2415/1.svg" />
+            </div>
+
+            <!-- 顶部标题 "纸条" figma left:20 top:10 -->
+            <div class="enter-1" style="width:359px;height:52px;left:20px;top:10px;position:absolute">
+                <div style="width:247px;height:28px;left:56px;top:12px;position:absolute;text-align:center">
+                    <span style="color:#1D1B20;font-size:22px;font-weight:500">纸条</span>
+                </div>
+            </div>
+
+            <!-- 主问候 "你现在在想什么呢？ 灯亮了，卸下防备吧。" figma left:18 top:71 -->
+            <div class="enter-1 home-title" style="left:18px;top:71px;position:absolute;font-size:38px;font-weight:500;line-height:1.2">
+                <span style="background:#55ACFA;color:transparent;background-clip:text">你现在<br/>在想什么呢？<br/></span>
+                <span style="background:#A1A1A1;color:transparent;background-clip:text">灯亮了，<br/>卸下防备吧。</span>
+            </div>
+
+            <!-- 卡 1：蓝紫黄线性渐变 2025/01/13 figma (15, 527) 181x294 -->
+            <div class="enter-3 note-card" style="width:181px;height:294px;left:15px;top:527px;position:absolute;border-radius:15px;background:linear-gradient(147deg,#55ACFA 0%,#E6BDFF 50%,#FFF7C7 100%)">
+                <div style="width:131px;left:25px;top:24px;position:absolute;text-align:right"><span style="color:rgba(0,0,0,0.5);font-size:8px;font-weight:500">2025/01/13</span></div>
+                <div style="width:131px;left:25px;top:45px;position:absolute;line-height:1.7"><span style="color:rgba(0,0,0,0.5);font-size:12px;font-weight:500">现实有时候像是一场延迟播放的电影，<br/>我在昨晚的梦里，<br/>已经提前看过了它的底片。<br/>那些路人交谈的语气，<br/>甚至空气里潮湿的比例，<br/>都准得让人心惊。</span></div>
+            </div>
+
+            <!-- 卡 2：米白 2025/01/04 figma (209, 571) 162x250 -->
+            <div class="enter-3 note-card" style="width:162px;height:250px;left:209px;top:571px;position:absolute;background:#F8F2E4;border-radius:15px">
+                <div style="width:140px;left:11px;top:30px;position:absolute;text-align:right"><span style="color:rgba(0,0,0,0.5);font-size:8px;font-weight:500">2025/01/04</span></div>
+                <div style="left:11px;top:51px;position:absolute;line-height:1.7"><span style="color:rgba(0,0,0,0.5);font-size:12px;font-weight:500">我怀疑，<br/>我们其实生活在<br/>别人的梦境边缘。</span></div>
+            </div>
+
+            <!-- 新纸条悬浮按钮 figma (301, 701) 53x53 -->
+            <div class="enter-4 fab-btn" title="写一条新纸条" style="width:53.21px;height:53.21px;left:301px;top:701px;position:absolute;cursor:pointer">
+                <img class="fab-circle" src="assets/CodeBuddyAssets/10_775/1.svg" style="position:absolute;left:0;top:0;width:53.21px;height:53.21px" />
+                <img class="fab-pencil" src="assets/CodeBuddyAssets/10_775/2.svg" style="position:absolute;left:11px;top:11.11px;width:31px;height:31px" />
+            </div>
+
+            <!-- 底部 TabBar（和午后版同结构） -->
+            <div class="enter-4 home-tabbar home-tabbar-noon" style="width:393px;height:73px;left:0;top:779px;position:absolute">
+                <div class="tabbar-bg"></div>
+                <div class="tab-item is-active" data-tab="home" style="left:41px;top:14px;position:absolute;width:32px;height:50px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2415/4.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:39px;text-align:center"><span style="background:#62B0D7;color:transparent;background-clip:text;font-size:10px;font-weight:400">主页</span></div>
+                </div>
+                <div class="tab-item page-next" data-tab="history" data-next="15" style="left:183px;top:13px;position:absolute;width:34px;height:51px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2415/5.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:40px;text-align:center"><span style="color:#A1A1A1;font-size:10px;font-weight:400">历史</span></div>
+                </div>
+                <div class="tab-item page-next" data-tab="user" data-next="16" style="left:325px;top:14px;position:absolute;width:32px;height:50px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2415/6.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:39px;text-align:center"><span style="color:#A1A1A1;font-size:10px;font-weight:400">用户</span></div>
+                </div>
+            </div>
+
+            <!-- 时段切换器 -->
+            <div class="period-switch" style="position:absolute;right:14px;top:58px;z-index:20">
+                <button class="period-btn" data-goto="9"  title="早晨 6:00-11:00">☀</button>
+                <button class="period-btn" data-goto="10" title="午后 12:00-18:00">🌤</button>
+                <button class="period-btn is-active" data-goto="11" title="傍晚 19:00-23:00">🌆</button>
+                <button class="period-btn" data-goto="12" title="深夜 23:00-05:00">🌙</button>
+            </div>
+
+        </div>
+    </div>
+    <div class="home-indicator"></div>
+</div>
+
+<!-- ========== 页 12：首页 · 纸条（figma 1_2462 · 深夜 23:00-05:00） ========== -->
+<div class="page page-home page-home-night" id="page-12" data-index="12" data-period="night">
+    <div class="figma-canvas">
+        <div class="home-bg"></div>
+        <!-- 深夜星空层（粒子星星） -->
+        <div class="night-stars">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div style="width:393px;height:852px;position:absolute;overflow:hidden">
+
+            <!-- 返回箭头 (figma 1.svg left:-101 top:3) -->
+            <div class="mbti-back page-next" data-next="0" style="left:-101px;top:3px;position:absolute;cursor:pointer;padding:10px 10px 10px 110px">
+                <img src="assets/CodeBuddyAssets/1_2462/1.svg" />
+            </div>
+
+            <!-- 顶部标题"纸条" figma left:20 top:10 -->
+            <div class="enter-1" style="width:359px;height:52px;left:20px;top:10px;position:absolute">
+                <div style="width:247px;height:28px;left:56px;top:12px;position:absolute;text-align:center">
+                    <span style="color:#1D1B20;font-size:22px;font-weight:500">纸条</span>
+                </div>
+            </div>
+
+            <!-- 主问候 "你现在在想什么呢？ 那些不能发朋友圈的，留在这里吧。" figma left:18 top:71 -->
+            <div class="enter-1 home-title" style="left:18px;top:71px;position:absolute;font-size:38px;font-weight:500;line-height:1.2">
+                <span style="background:#55ACFA;color:transparent;background-clip:text">你现在<br/>在想什么呢？<br/></span>
+                <span style="background:#A1A1A1;color:transparent;background-clip:text">那些不能发朋友圈的，<br/>留在这里吧。</span>
+            </div>
+
+            <!-- 唯一的主卡：蓝紫黄线性渐变 2025/01/13 figma (15, 527) 181x294 -->
+            <div class="enter-3 note-card" style="width:181px;height:294px;left:15px;top:527px;position:absolute;border-radius:15px;background:linear-gradient(147deg,#55ACFA 0%,#E6BDFF 50%,#FFF7C7 100%)">
+                <div style="width:131px;left:25px;top:24px;position:absolute;text-align:right"><span style="color:rgba(0,0,0,0.5);font-size:8px;font-weight:500">2025/01/13</span></div>
+                <div style="width:131px;left:25px;top:45px;position:absolute;line-height:1.7"><span style="color:rgba(0,0,0,0.5);font-size:12px;font-weight:500">现实有时候像是一场延迟播放的电影，<br/>我在昨晚的梦里，<br/>已经提前看过了它的底片。<br/>那些路人交谈的语气，<br/>甚至空气里潮湿的比例，<br/>都准得让人心惊。</span></div>
+            </div>
+
+            <!-- 新纸条悬浮按钮 figma (301, 701) 53x53 -->
+            <div class="enter-4 fab-btn" title="写一条新纸条" style="width:53.21px;height:53.21px;left:301px;top:701px;position:absolute;cursor:pointer">
+                <img class="fab-circle" src="assets/CodeBuddyAssets/10_775/1.svg" style="position:absolute;left:0;top:0;width:53.21px;height:53.21px" />
+                <img class="fab-pencil" src="assets/CodeBuddyAssets/10_775/2.svg" style="position:absolute;left:11px;top:11.11px;width:31px;height:31px" />
+            </div>
+
+            <!-- 底部 TabBar -->
+            <div class="enter-4 home-tabbar home-tabbar-noon" style="width:393px;height:73px;left:0;top:779px;position:absolute">
+                <div class="tabbar-bg"></div>
+                <div class="tab-item is-active" data-tab="home" style="left:41px;top:14px;position:absolute;width:32px;height:50px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2462/4.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:39px;text-align:center"><span style="background:#62B0D7;color:transparent;background-clip:text;font-size:10px;font-weight:400">主页</span></div>
+                </div>
+                <div class="tab-item page-next" data-tab="history" data-next="15" style="left:183px;top:13px;position:absolute;width:34px;height:51px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2462/5.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:40px;text-align:center"><span style="color:#A1A1A1;font-size:10px;font-weight:400">历史</span></div>
+                </div>
+                <div class="tab-item page-next" data-tab="user" data-next="16" style="left:325px;top:14px;position:absolute;width:32px;height:50px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2462/6.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:39px;text-align:center"><span style="color:#A1A1A1;font-size:10px;font-weight:400">用户</span></div>
+                </div>
+            </div>
+
+            <!-- 时段切换器 -->
+            <div class="period-switch" style="position:absolute;right:14px;top:58px;z-index:20">
+                <button class="period-btn" data-goto="9"  title="早晨 6:00-11:00">☀</button>
+                <button class="period-btn" data-goto="10" title="午后 12:00-18:00">🌤</button>
+                <button class="period-btn" data-goto="11" title="傍晚 19:00-23:00">🌆</button>
+                <button class="period-btn is-active" data-goto="12" title="深夜 23:00-05:00">🌙</button>
+            </div>
+
+        </div>
+    </div>
+    <div class="home-indicator"></div>
+</div>
+
+<!-- ========== 页 13：写纸条（figma 1_2657，支持键盘弹起） ========== -->
+<div class="page page-write" id="page-13" data-index="13">
+    <div class="figma-canvas">
+        <div class="write-bg"></div>
+        <!-- 统一蓝色底纹波浪（figma 1_1856/1.svg） -->
+        <img class="page-wave" src="assets/CodeBuddyAssets/1_1856/1.svg" alt="" style="z-index:1" />
+        <div style="width:393px;height:852px;position:absolute;overflow:hidden">
+
+            <!-- 返回箭头 figma 1.svg left:-84 top:21 -->
+            <div class="write-back" style="left:-84px;top:21px;position:absolute;cursor:pointer;padding:10px 10px 10px 95px">
+                <img src="assets/CodeBuddyAssets/1_2657/1.svg" />
+            </div>
+
+            <!-- 顶部标题"纸条" figma left:17 top:15 -->
+            <div class="enter-1" style="width:359px;height:52px;left:17px;top:15px;position:absolute">
+                <div style="width:247px;height:28px;left:56px;top:12px;position:absolute;text-align:center">
+                    <span style="color:#1D1B20;font-size:22px;font-weight:500">纸条</span>
+                </div>
+            </div>
+
+            <!-- 白色便笺卡 figma 35.svg (33, 141) 327x253 -->
+            <div class="enter-2 write-card" style="left:33px;top:141px;position:absolute;width:327px;height:253px">
+                <img src="assets/CodeBuddyAssets/1_2657/35.svg" style="position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none" />
+                <!-- 可编辑输入层：figma 占位符 left:40 top:42 -->
+                <div class="write-editable"
+                     contenteditable="true"
+                     data-placeholder="你今天想记录下什么？"
+                     spellcheck="false"></div>
+            </div>
+
+            <!-- 样式按钮 figma (34, 433) 150x43，白底蓝边 -->
+            <div class="enter-3 write-style-btn" style="width:150px;height:43px;left:34px;top:433px;position:absolute;cursor:pointer">
+                <div class="style-btn-bg"></div>
+                <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
+                    <span style="background:#62B0D7;color:transparent;background-clip:text;font-size:22px;font-weight:500;letter-spacing:6px">样式</span>
+                </div>
+            </div>
+
+            <!-- 保存按钮 figma (211, 433) 149x43，蓝绿渐变 -->
+            <div class="enter-3 write-save-btn" style="width:149px;height:43px;left:211px;top:433px;position:absolute;cursor:pointer">
+                <div style="position:absolute;inset:0;background:linear-gradient(249deg,#55ACFA 0%,#C5F3AB 100%);border-radius:15px"></div>
+                <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
+                    <span style="color:#fff;font-size:22px;font-weight:500;letter-spacing:6px">保存</span>
+                </div>
+            </div>
+
+            <!-- ===== iOS 风格模拟键盘（点击卡片激活） ===== -->
+            <div class="ios-keyboard" aria-hidden="true">
+                <!-- 候选词条 -->
+                <div class="kb-candidate">
+                    <div class="kb-cand kb-cand-selected">这个</div>
+                    <div class="kb-cand-divider"></div>
+                    <div class="kb-cand">你</div>
+                    <div class="kb-cand-divider"></div>
+                    <div class="kb-cand">我</div>
+                </div>
+                <!-- 第一行：q w e r t y u i o p -->
+                <div class="kb-row kb-row-1">
+                    <div class="kb-key">q</div><div class="kb-key">w</div><div class="kb-key">e</div>
+                    <div class="kb-key">r</div><div class="kb-key">t</div><div class="kb-key">y</div>
+                    <div class="kb-key">u</div><div class="kb-key">i</div><div class="kb-key">o</div>
+                    <div class="kb-key">p</div>
+                </div>
+                <!-- 第二行：a s d f g h j k l -->
+                <div class="kb-row kb-row-2">
+                    <div class="kb-key">a</div><div class="kb-key">s</div><div class="kb-key">d</div>
+                    <div class="kb-key">f</div><div class="kb-key">g</div><div class="kb-key">h</div>
+                    <div class="kb-key">j</div><div class="kb-key">k</div><div class="kb-key">l</div>
+                </div>
+                <!-- 第三行：Shift z x c v b n m ⌫ -->
+                <div class="kb-row kb-row-3">
+                    <div class="kb-key kb-fn">⇧</div>
+                    <div class="kb-key">z</div><div class="kb-key">x</div><div class="kb-key">c</div>
+                    <div class="kb-key">v</div><div class="kb-key">b</div><div class="kb-key">n</div>
+                    <div class="kb-key">m</div>
+                    <div class="kb-key kb-fn kb-delete">⌫</div>
+                </div>
+                <!-- 第四行：ABC 空格 返回 -->
+                <div class="kb-row kb-row-4">
+                    <div class="kb-key kb-fn">ABC</div>
+                    <div class="kb-key kb-space">空格</div>
+                    <div class="kb-key kb-fn kb-return">返回</div>
+                </div>
+                <!-- 底部 emoji / 麦克风 + home indicator -->
+                <div class="kb-bottom-row">
+                    <span class="kb-emoji">☺</span>
+                    <span class="kb-mic">🎙</span>
+                </div>
+                <div class="kb-home-indicator"></div>
+            </div>
+
+        </div>
+    </div>
+    <div class="home-indicator"></div>
+</div>
+
+<!-- ========== 页 14：封存（figma 1_2604 · 长按指纹淹没纸条） ========== -->
+<div class="page page-seal" id="page-14" data-index="14">
+    <div class="figma-canvas">
+        <div class="seal-bg"></div>
+        <div style="width:393px;height:852px;position:absolute;overflow:hidden">
+
+            <!-- 顶部"纸条"标题 -->
+            <div class="enter-1" style="width:359px;height:52px;left:17px;top:15px;position:absolute;z-index:5">
+                <div style="width:247px;height:28px;left:56px;top:12px;position:absolute;text-align:center">
+                    <span style="color:#1D1B20;font-size:22px;font-weight:500">纸条</span>
+                </div>
+            </div>
+
+            <!-- 白色便笺卡 figma 3.svg (33, 141) -->
+            <div class="seal-card enter-2" style="left:33px;top:141px;position:absolute;width:327px;z-index:2">
+                <img src="assets/CodeBuddyAssets/1_2604/3.svg" style="position:absolute;left:0;top:0;width:100%;height:auto;pointer-events:none" />
+                <!-- 纸条内容 figma 相对 (31, 42) -->
+                <div class="seal-content" style="position:absolute;left:31px;top:42px;right:20px;color:#5A5A5A;font-size:16px;font-weight:400;line-height:1.75;font-family:'Alibaba PuHuiTi 2.0','PingFang SC',sans-serif"></div>
+                <!-- 时间戳 figma 相对 (164, 454) -->
+                <div class="seal-time" style="position:absolute;left:164px;top:454px;color:#B3B3B3;font-size:14px;font-weight:400;font-family:'Inter',sans-serif"></div>
+            </div>
+
+            <!-- 蓝色海水（figma 4.svg）覆盖下半部分，从底部上升 -->
+            <div class="seal-water" style="position:absolute;left:0;right:0;bottom:0;z-index:3;pointer-events:none">
+                <img src="assets/CodeBuddyAssets/1_2604/4.svg" style="display:block;width:100%;height:auto" />
+            </div>
+
+            <!-- 中央指纹按钮 figma 5.svg (173, 519) —— 长按封存 -->
+            <div class="seal-fingerprint" title="长按封存" style="position:absolute;left:173px;top:519px;z-index:4;cursor:pointer;user-select:none;-webkit-user-select:none">
+                <img src="assets/CodeBuddyAssets/1_2604/5.svg" style="display:block" />
+                <svg class="seal-progress" viewBox="0 0 100 100" width="56" height="56" style="position:absolute;left:-4px;top:-4px;transform:rotate(-90deg);pointer-events:none">
+                    <circle cx="50" cy="50" r="46" fill="none" stroke="rgba(85,172,250,0.25)" stroke-width="3"/>
+                    <circle class="seal-progress-bar" cx="50" cy="50" r="46" fill="none" stroke="#55ACFA" stroke-width="3" stroke-linecap="round"
+                            stroke-dasharray="289" stroke-dashoffset="289"/>
+                </svg>
+            </div>
+
+            <!-- 提示文字 -->
+            <div class="seal-hint" style="position:absolute;left:0;right:0;top:600px;text-align:center;z-index:4;color:#5B8BB6;font-size:13px;letter-spacing:3px;font-weight:500">长按封存</div>
+
+            <!-- 右下铅笔按钮 figma (302, 719) 53x53 -->
+            <div class="fab-btn" title="继续写一条" style="width:53.21px;height:53.21px;left:302px;top:719px;position:absolute;cursor:pointer;z-index:4">
+                <img class="fab-circle" src="assets/CodeBuddyAssets/10_775/1.svg" style="position:absolute;left:0;top:0;width:53.21px;height:53.21px" />
+                <img class="fab-pencil" src="assets/CodeBuddyAssets/10_775/2.svg" style="position:absolute;left:11px;top:11.11px;width:31px;height:31px" />
+            </div>
+
+        </div>
+    </div>
+    <div class="home-indicator"></div>
+</div>
+
+<!-- ========== 页 15：回顾（热力图 + 按月切换 + 每日纸条列表） ========== -->
+<div class="page page-review" id="page-15" data-index="15">
+    <div class="figma-canvas">
+        <div style="width:393px;height:852px;position:absolute;overflow:hidden">
+
+            <!-- 返回箭头：回来源首页 -->
+            <div class="review-back" style="left:17px;top:25px;position:absolute;cursor:pointer;padding:8px;z-index:5">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                    <path d="M15 6l-6 6 6 6" fill="none" stroke="#1D1B20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+
+            <!-- 顶部标题 -->
+            <div class="enter-1" style="width:359px;left:17px;top:15px;position:absolute;z-index:4">
+                <div style="width:247px;height:28px;left:56px;top:12px;position:absolute;text-align:center">
+                    <span style="color:#1D1B20;font-size:22px;font-weight:500">纸条档案</span>
+                </div>
+            </div>
+
+            <!-- 统计小卡 -->
+            <div class="enter-2 review-stats" style="left:17px;top:80px;right:17px;position:absolute">
+                <div class="stat-item">
+                    <div class="stat-num" id="stat-total">—</div>
+                    <div class="stat-label">总纸条</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-num" id="stat-streak">—</div>
+                    <div class="stat-label">连续封存</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-num" id="stat-month">—</div>
+                    <div class="stat-label">本月</div>
+                </div>
+            </div>
+
+            <!-- 月份切换 -->
+            <div class="enter-2 review-month-switch" style="left:17px;top:186px;right:17px;position:absolute">
+                <button class="month-arrow" id="month-prev" title="上个月">‹</button>
+                <div class="month-title" id="month-title">2025 年 10 月</div>
+                <button class="month-arrow" id="month-next" title="下个月">›</button>
+            </div>
+
+            <!-- 周标签 -->
+            <div class="enter-3 review-weekdays" style="left:17px;top:238px;right:17px;position:absolute">
+                <span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span>
+            </div>
+
+            <!-- 热力图网格（月历） -->
+            <div class="enter-3 review-heatmap" id="review-heatmap" style="left:17px;top:268px;right:17px;position:absolute"></div>
+
+            <!-- 图例 -->
+            <div class="enter-4 review-legend" style="left:0;right:0;bottom:100px;position:absolute;text-align:center;font-size:11px;color:#8FA8BF">
+                <span>少</span>
+                <i class="legend-box legend-0"></i>
+                <i class="legend-box legend-1"></i>
+                <i class="legend-box legend-2"></i>
+                <i class="legend-box legend-3"></i>
+                <i class="legend-box legend-4"></i>
+                <span>多</span>
+            </div>
+
+            <!-- TabBar -->
+            <div class="enter-4 home-tabbar home-tabbar-noon" style="width:393px;height:73px;left:0;top:779px;position:absolute">
+                <div class="tabbar-bg"></div>
+                <div class="tab-item page-next" data-tab="home" data-next="10" style="left:41px;top:14px;position:absolute;width:32px;height:50px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2365/4.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:39px;text-align:center"><span style="color:#A1A1A1;font-size:10px;font-weight:400">主页</span></div>
+                </div>
+                <div class="tab-item is-active" data-tab="history" style="left:183px;top:13px;position:absolute;width:34px;height:51px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2365/5.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:40px;text-align:center"><span style="background:#62B0D7;color:transparent;background-clip:text;font-size:10px;font-weight:400">历史</span></div>
+                </div>
+                <div class="tab-item page-next" data-tab="user" data-next="16" style="left:325px;top:14px;position:absolute;width:32px;height:50px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2365/6.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:39px;text-align:center"><span style="color:#A1A1A1;font-size:10px;font-weight:400">用户</span></div>
+                </div>
+            </div>
+
+            <!-- 日列表抽屉（点击日期格子滑出） -->
+            <div class="review-sheet" id="review-sheet">
+                <div class="sheet-handle"></div>
+                <div class="sheet-title" id="sheet-title">2025 年 10 月 13 日</div>
+                <div class="sheet-count" id="sheet-count">3 条纸条</div>
+                <div class="sheet-list" id="sheet-list"></div>
+            </div>
+            <div class="review-mask" id="review-mask"></div>
+
+        </div>
+    </div>
+    <div class="home-indicator"></div>
+</div>
+
+<!-- ========== 页 16：用户（figma 1_2683） ========== -->
+<div class="page page-user" id="page-16" data-index="16">
+    <div class="figma-canvas">
+        <!-- 背景：顶部蓝色波浪（figma 1.svg） -->
+        <img class="user-wave" src="assets/CodeBuddyAssets/1_2683/1.svg" alt="" />
+        <div style="width:393px;height:852px;position:absolute;overflow:hidden">
+
+            <!-- 顶部标题栏：用户 figma (17, 15) -->
+            <div class="enter-1" style="width:359px;height:52px;left:17px;top:15px;position:absolute">
+                <div style="width:247px;height:28px;left:56px;top:12px;position:absolute;text-align:center">
+                    <span style="color:#1D1B20;font-size:22px;font-weight:500">用户</span>
+                </div>
+                <!-- 右上齿轮（figma 5.svg left:10 top:10，居右） -->
+                <div class="user-setting-btn" style="position:absolute;right:10px;top:10px;cursor:pointer;padding:4px">
+                    <img src="assets/CodeBuddyAssets/1_2683/5.svg" />
+                </div>
+            </div>
+
+            <!-- 头像 + 昵称 + 退出 区（figma 组） -->
+            <!-- 头像卡 figma (275, 89) 94x50 圆角 16 蓝边 -->
+            <div class="enter-2 user-avatar-card" style="width:94px;height:50px;left:275px;top:89px;position:absolute"></div>
+            <!-- 昵称 figma left:36 top:100 -->
+            <div class="enter-2" style="width:220px;left:36px;top:100px;position:absolute">
+                <span style="color:#414141;font-size:32px;font-weight:500;letter-spacing:2px">墨鱼不吃蒜</span>
+            </div>
+            <!-- 退出按钮 figma left:296 top:100 -->
+            <div class="enter-2 user-logout-btn" data-next="0" style="left:296px;top:100px;position:absolute;cursor:pointer;padding:4px 10px">
+                <span style="background:#55ACFA;color:transparent;background-clip:text;font-size:26px;font-weight:700;letter-spacing:2px">退出</span>
+            </div>
+
+            <!-- 分组小标题"玩法" figma (30, 155) -->
+            <div class="enter-2 user-group-title" style="left:30px;top:155px;position:absolute">
+                <span style="color:rgba(115,115,115,0.5);font-size:14px;font-weight:500">玩法</span>
+            </div>
+
+            <!-- 玩法卡片（figma 350x108 at 18,183） -->
+            <div class="enter-2 user-play-card" style="width:350px;height:108px;left:18px;top:183px;position:absolute">
+                <div class="play-item">
+                    <img src="assets/CodeBuddyAssets/1_2683/7.svg" class="play-icon" />
+                    <span class="play-label">小组件</span>
+                </div>
+                <div class="play-item">
+                    <img src="assets/CodeBuddyAssets/1_2683/8.svg" class="play-icon" />
+                    <span class="play-label">记录统计</span>
+                </div>
+                <div class="play-item">
+                    <img src="assets/CodeBuddyAssets/1_2683/9.svg" class="play-icon" />
+                    <span class="play-label">我的手表</span>
+                </div>
+            </div>
+
+            <!-- 分组小标题"基础" figma (30, 301) -->
+            <div class="enter-3 user-group-title" style="left:30px;top:301px;position:absolute">
+                <span style="color:rgba(115,115,115,0.5);font-size:14px;font-weight:500">基础</span>
+            </div>
+
+            <!-- 基础设置卡（figma 357x268 at 18,331） -->
+            <div class="enter-3 user-setting-card" style="width:357px;height:268px;left:18px;top:331px;position:absolute">
+                <div class="setting-row">
+                    <img src="assets/CodeBuddyAssets/1_2683/10.svg" class="setting-icon" />
+                    <span class="setting-label">使用指南</span>
+                    <span class="setting-arrow">›</span>
+                </div>
+                <div class="setting-row">
+                    <img src="assets/CodeBuddyAssets/1_2683/12.svg" class="setting-icon" />
+                    <span class="setting-label">字体格式</span>
+                    <span class="setting-arrow">›</span>
+                </div>
+                <div class="setting-row">
+                    <img src="assets/CodeBuddyAssets/1_2683/14.svg" class="setting-icon" />
+                    <span class="setting-label">设置应用锁</span>
+                    <span class="setting-arrow">›</span>
+                </div>
+                <div class="setting-row">
+                    <img src="assets/CodeBuddyAssets/1_2683/16.svg" class="setting-icon" />
+                    <span class="setting-label">主题设置</span>
+                    <span class="setting-arrow">›</span>
+                </div>
+                <div class="setting-row setting-row-last">
+                    <img src="assets/CodeBuddyAssets/1_2683/18.svg" class="setting-icon" />
+                    <span class="setting-label">设定修改</span>
+                    <span class="setting-arrow">›</span>
+                </div>
+            </div>
+
+            <!-- "更多" figma (30, 612) -->
+            <div class="enter-4 user-group-title" style="left:30px;top:612px;position:absolute">
+                <span style="color:#ABD6FD;font-size:14px;font-weight:500">更多</span>
+            </div>
+
+            <!-- 高级卡（figma 357x112 at 18,640） -->
+            <div class="enter-4 user-setting-card user-setting-card-more" style="width:357px;height:112px;left:18px;top:640px;position:absolute">
+                <div class="setting-row">
+                    <img src="assets/CodeBuddyAssets/1_2683/19.svg" class="setting-icon" />
+                    <span class="setting-label">高级</span>
+                    <span class="setting-arrow">›</span>
+                </div>
+                <div class="setting-row setting-row-last">
+                    <img src="assets/CodeBuddyAssets/1_2683/21.svg" class="setting-icon" />
+                    <span class="setting-label">为防水纸条评分</span>
+                    <span class="setting-arrow">›</span>
+                </div>
+            </div>
+
+            <!-- 底部 TabBar (figma 393x73 at 0,779) -->
+            <div class="enter-4 home-tabbar home-tabbar-noon" style="width:393px;height:73px;left:0;top:779px;position:absolute">
+                <div class="tabbar-bg"></div>
+                <div class="tab-item user-tab-home" data-tab="home" style="left:41px;top:14px;position:absolute;width:32px;height:50px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2683/2.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:39px;text-align:center"><span style="color:#A1A1A1;font-size:10px;font-weight:400">主页</span></div>
+                </div>
+                <div class="tab-item page-next" data-tab="history" data-next="15" style="left:183px;top:13px;position:absolute;width:34px;height:51px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2683/3.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:40px;text-align:center"><span style="color:#A1A1A1;font-size:10px;font-weight:400">历史</span></div>
+                </div>
+                <div class="tab-item is-active" data-tab="user" style="left:325px;top:14px;position:absolute;width:32px;height:50px;cursor:pointer">
+                    <div style="position:absolute;left:0;top:0"><img src="assets/CodeBuddyAssets/1_2683/4.svg" /></div>
+                    <div style="position:absolute;left:0;right:0;top:39px;text-align:center"><span style="background:#62B0D7;color:transparent;background-clip:text;font-size:10px;font-weight:400">用户</span></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="home-indicator"></div>
+</div>
+
+</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
